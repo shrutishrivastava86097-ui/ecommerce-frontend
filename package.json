@@ -8,5 +8,13 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shrutishrivastava86097-ui/ecommerce-frontend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shrutishrivastava86097-ui/ecommerce-frontend/issues"
+  },
+  "homepage": "https://github.com/shrutishrivastava86097-ui/ecommerce-frontend#readme"
 }
